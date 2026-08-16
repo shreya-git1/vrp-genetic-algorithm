@@ -1,0 +1,9 @@
+{
+  "num_locations": 105,
+  "vehicle_capacity": 50,
+  "best_total_distance": 2963.438946222778,
+  "num_vehicles_used": 11,
+  "convergence_generation": 238,
+  "total_generations": 300,
+  "runtime_seconds": 4.61
+}
